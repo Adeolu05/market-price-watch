@@ -96,3 +96,6 @@ market-price-watch/
 ## Author
 
 David Peluola ([@Adeolu05](https://github.com/Adeolu05))
+## License
+
+[MIT](LICENSE)
